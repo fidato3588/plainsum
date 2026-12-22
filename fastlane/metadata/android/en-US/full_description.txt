@@ -1,0 +1,13 @@
+Plainsum is a scientific calculator laid out like the one on your desk, with a clear display and real-looking keys.
+
+See the answer as you type. Move the cursor to fix a mistake without starting again. Tap any earlier answer in the history to use it in your next calculation.
+
+What it does:
+• Sine, cosine and tangent, with inverses and hyperbolics, in degrees or radians
+• Natural and base 10 logs, powers, roots, factorials and reciprocals
+• Percentages that work the way you expect: 200+10% is 220
+• π, e, scientific notation and the last answer
+• History of your last 50 answers
+• Portrait and landscape layouts, on phones and tablets
+
+No ads, no account and no internet access. Your calculations stay on your device.

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="slate_case">#2B3846</color>
+    <style name="Theme.Plainsum" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/slate_case</item>
+    </style>
+</resources>
